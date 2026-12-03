@@ -74,7 +74,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get mobileClearButton => 'Effacer';
 
   @override
-  String get mobileClearMoves => 'Clear moves';
+  String get mobileClearMoves => 'Supprimer les coups';
 
   @override
   String get mobileCodeExpiresMessage => 'Le code expire après 5 minutes et ne peut être utilisé qu\'une seule fois.';
@@ -1022,6 +1022,12 @@ class AppLocalizationsFr extends AppLocalizations {
   String get broadcastDownloadAllRounds => 'Télécharger toutes les rondes';
 
   @override
+  String get broadcastShareThisBroadcastByUrl => 'Partager cette diffusion par URL';
+
+  @override
+  String get broadcastDownloadPgn => 'Télécharger le PGN';
+
+  @override
   String get broadcastResetRound => 'Réinitialiser cette ronde';
 
   @override
@@ -1281,6 +1287,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String broadcastUnderXEloTournament(String param) {
     return 'Moins de $param';
   }
+
+  @override
+  String get broadcastMentionPositionInChat => 'Mentionner cette position dans le chat';
 
   @override
   String broadcastNbBroadcasts(int count) {
@@ -2421,9 +2430,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get preferencesMoveConfirmation => 'Confirmation de coup';
-
-  @override
-  String get preferencesMultipleChoices => 'Choix multiples.';
 
   @override
   String get preferencesExplainCanThenBeTemporarilyDisabled => 'Peut être désactivé pendant une partie grâce au menu de l\'échiquier';
@@ -4420,6 +4426,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get orUploadPgnFile => 'Ou téléverser un fichier PGN';
 
   @override
+  String get selectImage => 'Sélectionner une image';
+
+  @override
   String get continueFromHere => 'Continuer depuis cette position';
 
   @override
@@ -5163,7 +5172,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get really => 'pour de vrai';
 
   @override
-  String get lichessUpdates => 'Mises à jour de Lichess';
+  String get lichessUpdates => 'Nouvelles Lichess';
 
   @override
   String get contribute => 'Contribuer';
@@ -5618,6 +5627,12 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get pieceSet => 'Jeu de pièces';
+
+  @override
+  String get showLess => 'Afficher moins';
+
+  @override
+  String get showMore => 'Afficher plus';
 
   @override
   String get embedInYourWebsite => 'Intégrer dans votre site web';
@@ -6987,9 +7002,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get studyContributor => 'Contributeur';
-
-  @override
-  String get studyKick => 'Éjecter';
 
   @override
   String get studyRemove => 'Supprimer';
